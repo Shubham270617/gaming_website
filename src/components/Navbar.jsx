@@ -5,13 +5,14 @@ import { useWindowScroll } from 'react-use';
 import gsap from 'gsap';
 import { Link, useNavigate, useLocation } from 'react-router-dom'
 
+
 const navItems = [
-  { name: "Home", path: "/" },
-  { name: "Features", path: "#features" },
-  { name: "Login", path: "/login" },
-  { name: "Signup", path: "/signup" },
-  { name: "About", path: "#about" },
-  { name: "Contact", path: "#contact" }
+    { name: "Home", path: "/" },
+    { name: "Features", path: "#features" },
+    { name: "Login", path: "/login" },
+    { name: "Signup", path: "/signup" },
+    { name: "About", path: "#about" },
+    { name: "Contact", path: "#contact" }
 ];
 
 const Navbar = () => {
